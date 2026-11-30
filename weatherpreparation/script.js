@@ -16,9 +16,9 @@ const weatherTools = [
   {
     title: "Airport Observations",
     icon: "📡",
-    description: "Open KNMI airport observations for current field weather information across Dutch airfields.",
-    url: "https://www.knmi.nl/nederland-nu/luchtvaart/vliegveldwaarnemingen",
-    badge: "KNMI"
+    description: "Open METAR-TAF tool for airport observations and current field weather information across Dutch airfields.",
+    url: "https://metar-taf.com/?c=520126.51251.7&p=520908.51222",
+    badge: "METAR-TAF"
   },
   {
     title: "Windy",
